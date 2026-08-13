@@ -8,7 +8,7 @@
 ### About me
 
 - 🎓 Software engineering student at the University of Ottawa, into embedded systems and firmware
-- 🚀 Right now I'm building [Persona 3 Dual](https://github.com/p3d-project/persona-3-dual), a Nintendo DS demake of Persona 3 with a custom C++ engine
+- 🚀 As the founder of [The P3D Project](https://github.com/p3d-project), I'm building [Persona 3 Dual](https://github.com/p3d-project/persona-3-dual), a Nintendo DS demake of Persona 3 with a custom open-source C++ engine
 - 🛠️ I did a co-op at Ciena writing C firmware for VxWorks RTOS & Linux
 - 🔧 Curious about how low-level software makes things "just work". Think software like Proton/FEX, or AR/VR adjacent tech!
 
