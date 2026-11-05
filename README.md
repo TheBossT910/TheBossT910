@@ -1,16 +1,14 @@
 <div align="center">
   <h1>Hey, I'm Taha Rashid 👋</h1>
-  <h4>Embedded Software Engineer | 3rd Year SWE @ uOttawa</h4>
+  <h4>Embedded SWE Student (3rd Year) @ uOttawa, Canada</h4>
 </div>
 
 ---
 
 ### About me
-
-- 🎓 Software engineering student at the University of Ottawa, into embedded systems and firmware
-- 🚀 As the founder of [The P3D Project](https://github.com/p3d-project), I'm building [Persona 3 Dual](https://github.com/p3d-project/persona-3-dual), a Nintendo DS demake of Persona 3 with a custom open-source C++ engine
-- 🛠️ I did a co-op at Ciena writing C firmware for VxWorks RTOS & Linux
-- 🔧 Curious about how low-level software makes things "just work". Think software like Proton/FEX, or AR/VR adjacent tech!
+- Busy leading a **44+ person team** building a Nintendo DS video game in C++ from the ground up - [Persona 3 Dual](https://github.com/p3d-project/persona-3-dual)
+- Currently @ **Ciena** as an Embedded SWE Intern & available Summer 2027.
+- Interested in impactful embedded and low level software that powers cool tech.
 
 <h3 align="left">Tech Stack</h3>
 <p align="left">
