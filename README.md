@@ -3,11 +3,9 @@
   <h4>Embedded SWE Student (3rd Year) @ uOttawa, Canada</h4>
 </div>
 
----
-
 ### About me
-- Busy leading a **44+ person team** building a Nintendo DS video game in C++ from the ground up - [Persona 3 Dual](https://github.com/p3d-project/persona-3-dual)
-- Currently @ **Ciena** as an Embedded SWE Intern & available Summer 2027.
+- **Looking for Summer 2027 Internships (Embedded/Firmware)**.
+- Currently @ **Ciena** as an Embedded SWE Intern.
 - Interested in impactful embedded and low level software that powers cool tech.
 
 <h3 align="left">Tech Stack</h3>
